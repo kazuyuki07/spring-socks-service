@@ -8,7 +8,6 @@ import org.springframework.boot.test.context.SpringBootTest;
 import su.yuk1chan.springsocks.dto.SocksDTO;
 import su.yuk1chan.springsocks.entity.Socks;
 import su.yuk1chan.springsocks.exceptions.NotFoundException;
-import su.yuk1chan.springsocks.mapper.SocksMapper;
 import su.yuk1chan.springsocks.repository.SocksRepository;
 import su.yuk1chan.springsocks.services.SocksService;
 
