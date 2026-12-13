@@ -45,11 +45,10 @@ public class SocksService {
     }
 
 
-    public void deleteSocks(Long id) {
-        Socks foundSocks = socksRepository.findById(id)
-                .orElseThrow(() -> new NotFoundException("Носки id: " + id + " не найдены")
-        );
-
-        socksRepository.delete(foundSocks);
+    public void deleteSocksById(Long id) {
+        if (!socksRepository.existsById(id)) {
+            throw new NotFoundException("Не найдены носки с id: " + id);
+        }
+        socksRepository.deleteById(id);
     }
 }

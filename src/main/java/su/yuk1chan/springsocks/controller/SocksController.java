@@ -32,7 +32,7 @@ public class SocksController {
 
     @DeleteMapping("/{socksId}")
     @ResponseStatus(HttpStatus.NO_CONTENT)
-    public void deleteSocks(@PathVariable Long socksId) {
-        socksService.deleteSocks(socksId);
+    public void deleteSocksById(@PathVariable Long socksId) {
+        socksService.deleteSocksById(socksId);
     }
 }
